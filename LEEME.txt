@@ -1,0 +1,14 @@
+COMO OBTENER EL APK (sin instalar nada en el PC)
+
+1) Crea una cuenta gratuita en github.com y pulsa "New repository" (ponle el nombre que quieras).
+2) En el repositorio nuevo pulsa "uploading an existing file" y arrastra TODO el contenido de esta carpeta
+   (incluida la carpeta oculta .github). Pulsa "Commit changes".
+   Si la carpeta .github no se sube: "Add file > Create new file", escribe el nombre
+   .github/workflows/build.yml y pega dentro el contenido de ese archivo.
+3) Ve a la pestana "Actions". Se ejecuta "Compilar APK" (tarda unos 3-5 minutos).
+   Si no arranca, entra en el flujo y pulsa "Run workflow".
+4) Al terminar, abre la ejecucion y en "Artifacts" descarga "tamagotchi-apk".
+   Descomprime y tendras app-debug.apk.
+5) Pasalo al movil e instalalo (Android te pedira permitir "instalar apps de origen desconocido").
+
+Tambien sirve en Android Studio: abre esta carpeta y usa Build > Build APK(s).
