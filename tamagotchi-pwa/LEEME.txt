@@ -1,5 +1,0 @@
-INSTALAR EN ANDROID
-1) Sube esta carpeta a un hosting gratuito con HTTPS (la forma mas rapida: https://app.netlify.com/drop, arrastras la carpeta y te da un enlace).
-2) Abre el enlace en Chrome del movil.
-3) Menu de los tres puntos > "Instalar aplicacion" (o "Anadir a pantalla de inicio").
-Tras la primera carga funciona sin internet.
